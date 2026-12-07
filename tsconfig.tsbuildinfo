@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/homescreen.tsx","./src/components/quizscreen.tsx","./src/components/resultsscreen.tsx","./src/components/scoreboardscreen.tsx","./src/components/topbar.tsx","./src/constants/categories.ts","./src/utils/quizbuilder.ts","./src/utils/sound.ts","./src/utils/storage.ts"],"version":"5.9.3"}
